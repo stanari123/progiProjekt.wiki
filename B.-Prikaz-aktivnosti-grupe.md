@@ -38,35 +38,32 @@
 
 _**Kontinuirano osvježavanje**_
 
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
+Zadatak | Luka Zorić | Marko Vrkić | Jakov Svalina | Isa Trobradović | Vinko Šapina | Oleksandr Malik
+-- | -- | -- | -- | -- | -- | --
+Upravljanje projektom |   |   |   |   | 6 |  
+Opis projektnog zadatka |   |   |   |   | 3 |  
+Funkcionalni zahtjevi |   |   |   |   | 3 |  
+Opis pojedinih obrazaca |   |   |   |   |   | 5
+Dijagram obrazaca |   |   |   |   |   | 4
+Sekvencijski dijagrami |   |   |   |   |   | 6
+Opis ostalih zahtjeva |   |   |   |   |   | 2
+Arhitektura i dizajn sustava | 7 | 7 |   |   |   |  
+Baza podataka |   |   |   |   | 6 | 3
+Dijagram razreda | 5 | 4 |   |   |   |  
+Dijagram stanja | 3 | 3 |   |   |   |  
+Dijagram komponenti |   |   |   |   |   | 4
+Korištene tehnologije i alati |   |   | 4 |   |   |  
+Ispitivanje programskog rješenja |   |   |   | 10 |   |  
+Dijagram razmještaja | 3 | 3 |   |   |   |  
+Upute za puštanje u pogon |   |   | 5 |   |   |  
+Dnevnik sastajanja |   |   | 3 |   |   |  
+Izrada aplikacije | 6 | 6 | 8 | 12 |   |  
+Izrada početne stranice | 5 | 4 |   |   |   |  
+Izrada baze podataka |   |   |   |   | 7 | 3
+Spajanje s bazom podataka |   |   | 6 |   |   |  
+Izrada programske potpore |   |   | 7 | 18 |   |  
+Ukupno | 29 | 27 | 33 | 40 | 25 | 26
 
 
 # Dijagram pregleda promjena 
