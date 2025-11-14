@@ -2,21 +2,21 @@
 
 1. sastanak
 	- datum: 18. listopada 2025.
-	- prisustvovali: Marko Vrkić, Luka Zorić, Oleksandr Malik, Vinko Šapina, Isa Trobradović, Jakov Svalina
+	- prisustvovali: M.Vrkić, L.Zorić, O.Malik, V.Šapina, I.Trobradović, J.Svalina
 	- teme sastanka:
 		- odabir projektnog zadatka - prihvaćanje StanBlog zadatka
 		- uspostavljanje WhatsApp grupe svih članova tima
 		- dogovaranje uloga u razvoju projekta
 2. sastanak
 	- datum: 22. listopada 2025.
-	- prisustvovali: Marko Vrkić, Luka Zorić, Oleksandr Malik, Vinko Šapina, Isa Trobradović, Jakov Svalina
+	- prisustvovali: M.Vrkić, L.Zorić, O.Malik, V.Šapina, I.Trobradović, J.Svalina
 	- teme sastanka:
 		- odabir konkretnih tehnologija koje će se koristiti za razvoj projekta - React, NodeJS, Supabase, API-jevi
 		- osmišljavanje prve inačice dizajna web-stranice
 		- određivanje prioritetnih funkcionalnih zahtjeva za razvoj do prve predaje projekta
 3. sastanak
 	 - datum: 4. studenog 2025.
-	 - prisustvovali: Marko Vrkić, Luka Zorić, Oleksandr Malik, Vinko Šapina, Isa Trobradović, Jakov Svalina
+	 - prisustvovali: M.Vrkić, L.Zorić, O.Malik, V.Šapina, I.Trobradović, J.Svalina
 	 - teme sastanka:
 		 - uspostavljanje rokova svakom članu za isporuku svoga dijela zadatka
 		 - modifikacija baze podataka u svrhu lakšeg backend razvoja 
@@ -25,10 +25,14 @@
 		- [#5](https://github.com/stanari123/progiProjekt/issues/5)
 
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+
+| Tjedan | Ključne aktivnosti                                                                                                                           | Angažirani članovi tima |
+| ------ | -------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
+| 3.     | raspodjela dužnosti, odabir projektnog zadatka                                                                                               | MV, LZ, OM, VŠ, IT, JS  |
+| 4.     | razrada plana razvoja web-aplikacije, dogovor oko implementiranja željenih usluga i dodatnih funkcionalnosti te odabir razvojnih tehnologija | MV, LZ, OM, VŠ, IT, JS  |
+| 5.     | razvoj baze podataka, razvoj prototipa projekta koristeći privremenu lokalnu bazu                                                            | VŠ, IT                  |
+| 6.     | povezivanje aplikacije sa Supabase bazom i refactoring kako bi aplikacija radila s njom                                                      | JS, IT                  |
+| 7.     | deployment                                                                                                                                   | JS                      |
 
 # Tablica aktivnosti
 
