@@ -1,25 +1,28 @@
-TO DO 
+# Dnevnik sastajanja
 
-#Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
-
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+	- datum: 18. listopada 2025.
+	- prisustvovali: Marko Vrkić, Luka Zorić, Oleksandr Malik, Vinko Šapina, Isa Trobradović, Jakov Svalina
+	- teme sastanka:
+		- odabir projektnog zadatka - prihvaćanje StanBlog zadatka
+		- uspostavljanje WhatsApp grupe svih članova tima
+		- dogovaranje uloga u razvoju projekta
 2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+	- datum: 22. listopada 2025.
+	- prisustvovali: Marko Vrkić, Luka Zorić, Oleksandr Malik, Vinko Šapina, Isa Trobradović, Jakov Svalina
+	- teme sastanka:
+		- odabir konkretnih tehnologija koje će se koristiti za razvoj projekta - React, NodeJS, Supabase, API-jevi
+		- osmišljavanje prve inačice dizajna web-stranice
+		- određivanje prioritetnih funkcionalnih zahtjeva za razvoj do prve predaje projekta
+3. sastanak
+	 - datum: 4. studenog 2025.
+	 - prisustvovali: Marko Vrkić, Luka Zorić, Oleksandr Malik, Vinko Šapina, Isa Trobradović, Jakov Svalina
+	 - teme sastanka:
+		 - uspostavljanje rokova svakom članu za isporuku svoga dijela zadatka
+		 - modifikacija baze podataka u svrhu lakšeg backend razvoja 
+	- poveznica na issue: 
+		- https://github.com/stanari123/progiProjekt/issues/1
+		- https://github.com/stanari123/progiProjekt/issues/5
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
