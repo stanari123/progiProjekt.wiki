@@ -8,3 +8,4 @@
 | 0.5  | Nadopunjen dnevnik sastanaka         | Jakov Svalina | 14.11.2025. |
 | 0.6  | Objašnjena arhitektura i dizajn      | Luka Zorić    | 14.11.2025. |
 | 0.7  | Dodani dijagrami razreda,mvc arhitektura, sklopoprogramski zahtjevi   | Marko Vrkić  | 14.11.2025. |
+| 0.8  | Napravljena analiza zahtjeva i detaljan opis projektnog zadatka   | Vinko Šapina  | 14.11.2025. |
