@@ -5,3 +5,4 @@
 | 0.2  | Uređen README.md                     | Jakov Svalina | 18.10.2025. |
 | 0.3  | Dodan opis projektnog zadatka        | Jakov Svalina | 21.10.2025. |
 | 0.4  | Odrađena analiza zahtjeva            | Jakov Svalina | 21.10.2025. |
+| 0.5  | Nadopunjen dnevnik sastanaka         | Jakov Svalina | 14.11.2025. |
