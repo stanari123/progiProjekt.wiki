@@ -71,15 +71,17 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+![Dijagram promjena](https://github.com/stanari123/progiProjekt/blob/e6af7c12e6c952831189bfbca6d4c702bf921fbc/images/Commits%20over%20time.png)
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
-
+- izazovi projekta:
+	- loša komunikacija i posljedični manjak koordinacije
+		- rješenje: sastanci uživo i jasno podijeljeni zadatci i dobro definirani vremenski rokovi
+	- korištenje nepoznatih tehnologija
+		- rješenje: čitanje dokumentacije i istraživanje o uporabi vanjskih servisa poput Supabase i NodeJS
+	- nedovoljno dobro definirani zahtjevi od backend tima prema timu za bazi, stoga je baza bila problematična za koristiti
+		- rješenje: jasno definiranje svih atributa i parametara koje backend tim treba kako bi se mogao ostvariti prijelaz na vanjsku bazu Supabase
+	- kašnjenje u razvoju
+		- rješenje: sastanci na kojima se jasno definira opseg projekta koji će se implementirati u zadanom vremenskom intervalu
 
