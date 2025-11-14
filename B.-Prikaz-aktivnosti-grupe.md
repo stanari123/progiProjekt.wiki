@@ -21,8 +21,8 @@
 		 - uspostavljanje rokova svakom članu za isporuku svoga dijela zadatka
 		 - modifikacija baze podataka u svrhu lakšeg backend razvoja 
 	- poveznica na issue: 
-		- https://github.com/stanari123/progiProjekt/issues/1
-		- https://github.com/stanari123/progiProjekt/issues/5
+		- #1
+		- #5
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
