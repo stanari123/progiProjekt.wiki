@@ -13,3 +13,4 @@
 | 1.0  | Tehnologije za implementaciju aplikacije(izuzev testiranja), zaključak i budući rad | Marko Vrkić | 19.01.2026|
 | 1.1  | Ažurirani dijagrami frontend,backend i cjelokupne arhitekture susutava,nadodani dijagrami stanja i aktivnosti | Marko Vrkić | 20.01.2026|
 | 1.2  | Ispravljene nepravilnosti prve revizije projekta | Marko Vrkić | 22.01.2026|
+| 1.3  | Napravljena dokumentacija za ispitivanje programskog rješenja | Oleksandr Malik  | 22.01.2026 |
