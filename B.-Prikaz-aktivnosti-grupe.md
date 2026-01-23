@@ -69,33 +69,32 @@
 _**Kontinuirano osvježavanje**_
 
 
-Zadatak | Luka Zorić | Marko Vrkić | Jakov Svalina | Isa Trobradović | Vinko Šapina | Oleksandr Malik
--- | -- | -- | -- | -- | -- | --
-Upravljanje projektom |   |   |   |   | 10 |  
-Opis projektnog zadatka |   |   |   |   | 3 |  
-Funkcionalni zahtjevi |   |   |   |   | 3 |  
-Opis pojedinih obrazaca |   |   |   |   |   | 11
-Dijagram obrazaca |   |   |   |   |   | 5
-Sekvencijski dijagrami |   |   |   |   |   | 7
-Opis ostalih zahtjeva |   |   |   |   |   | 2
-Arhitektura i dizajn sustava | 7 | 7 |   |   |   |  
-Baza podataka |   |   |   |   | 7 | 3
-Dijagram razreda | 7 | 6 |   |   |   |  
-Dijagram stanja | 4 | 4 |   |   |   |  
-Dijagram komponenti |   |   |   |   |   | 5
-Korištene tehnologije i alati |   |   | 4 |   |   |  
-Ispitivanje programskog rješenja |   |   |   | 12 |   |  
-Dijagram razmještaja | 3 | 5 |   |   |   |  
-Upute za puštanje u pogon |   |   | 3 |   |   |  
-Puštanje u pogon |   |   |  3 |   |   |
-Dnevnik sastajanja |   |   | 3 |   |   |  
-Izrada aplikacije | 15 | 12 | 43| 24 |  9 |  2
-Izrada početne stranice | 5 | 4 |   |   |   |  
-Izrada baze podataka |   |   |   |   | 8 | 3
-Spajanje s bazom podataka |   |   | 6 | 4  |   |  
-Izrada programske potpore |   |   | 9 | 18 | 4  |  
-Ukupno | 41 | 38 | 71 | 58 | 41 | 33
-
+| Zadatak                          | Luka Zorić | Marko Vrkić | Jakov Svalina | Isa Trobradović | Vinko Šapina | Oleksandr Malik |
+| -------------------------------- | ---------- | ----------- | ------------- | --------------- | ------------ | --------------- |
+| Upravljanje projektom            |            |             | 2             | 8               | 10           |                 |
+| Opis projektnog zadatka          |            |             | 1             |                 | 3            |                 |
+| Funkcionalni zahtjevi            |            |             | 2             |                 | 3            |                 |
+| Opis pojedinih obrazaca          |            |             | 1             |                 |              | 11              |
+| Dijagram obrazaca                |            |             | 1             |                 |              | 5               |
+| Sekvencijski dijagrami           |            |             | 1             |                 |              | 7               |
+| Opis ostalih zahtjeva            |            |             | 1             |                 |              | 2               |
+| Arhitektura i dizajn sustava     | 7          | 7           |               | 9               |              |                 |
+| Baza podataka                    |            |             |               |                 | 7            | 3               |
+| Dijagram razreda                 | 7          | 6           | 1             |                 |              |                 |
+| Dijagram stanja                  | 4          | 4           |               |                 |              |                 |
+| Dijagram komponenti              |            |             |               |                 |              | 5               |
+| Korištene tehnologije i alati    |            |             | 4             |                 |              |                 |
+| Ispitivanje programskog rješenja |            |             | 7             | 12              |              |                 |
+| Dijagram razmještaja             | 3          | 5           |               |                 |              |                 |
+| Upute za puštanje u pogon        |            |             | 3             |                 |              |                 |
+| Puštanje u pogon                 |            |             | 3             |                 |              |                 |
+| Dnevnik sastajanja               |            |             | 1             |                 |              |                 |
+| Izrada aplikacije                | 15         | 12          | 38            | 45              | 22           |  2              |
+| Izrada početne stranice          | 5          | 4           | 2             | 8               |              |                 |
+| Izrada baze podataka             |            |             |               |                 | 8            | 3               |
+| Spajanje s bazom podataka        |            |             | 25            | 4               |              |                 |
+| Izrada programske potpore        |            |             | 10            | 18              | 4            |                 |
+| Ukupno                           | 41         | 38          | 103           | 104             | 57           | 33              |
 
 ## Dijagram pregleda promjena 
 
