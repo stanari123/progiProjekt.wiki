@@ -86,10 +86,10 @@ Dijagram komponenti |   |   |   |   |   | 5
 Korištene tehnologije i alati |   |   | 4 |   |   |  
 Ispitivanje programskog rješenja |   |   |   | 12 |   |  
 Dijagram razmještaja | 3 | 5 |   |   |   |  
-Upute za puštanje u pogon |   |   | 6 |   |   |  
-Puštanje u pogon |   |   |  16 |   |   |
+Upute za puštanje u pogon |   |   | 3 |   |   |  
+Puštanje u pogon |   |   |  3 |   |   |
 Dnevnik sastajanja |   |   | 3 |   |   |  
-Izrada aplikacije | 15 | 12 | 30 | 24 |  9 |  2
+Izrada aplikacije | 15 | 12 | 43| 24 |  9 |  2
 Izrada početne stranice | 5 | 4 |   |   |   |  
 Izrada baze podataka |   |   |   |   | 8 | 3
 Spajanje s bazom podataka |   |   | 6 | 4  |   |  
