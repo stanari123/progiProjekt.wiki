@@ -10,3 +10,5 @@
 | 0.7  | Dodani dijagrami razreda,mvc arhitektura, sklopoprogramski zahtjevi   | Marko Vrkić  | 14.11.2025. |
 | 0.8  | Napravljena analiza zahtjeva i detaljan opis projektnog zadatka   | Vinko Šapina  | 14.11.2025. |
 | 0.8  | Napravljena Specifikacija zahtjeva sustava i dopunjena Arhitektura i dizajn sustava | Oleksandr Malik  | 14.11.2025. |
+| 1.0  | Ispravljeni dijagrami frontend,backend i cjelokupne arhitekture susutava,nadodan dijagram stanja i aktivnosti | Marko Vrkić | 20.01.2026|
+|
