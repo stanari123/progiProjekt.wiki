@@ -94,7 +94,7 @@ Izrada početne stranice | 5 | 4 |   |   |   |  
 Izrada baze podataka |   |   |   |   | 8 | 3
 Spajanje s bazom podataka |   |   | 6 | 4  |   |  
 Izrada programske potpore |   |   | 9 | 18 | 4  |  
-Ukupno | 41 | 38 | 61 | 58 | 41 | 33
+Ukupno | 41 | 38 | 71 | 58 | 41 | 33
 
 
 # Dijagram pregleda promjena 
