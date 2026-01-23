@@ -97,9 +97,29 @@ Izrada programske potpore |   |   | 9 | 18 | 4  |  
 Ukupno | 41 | 38 | 71 | 58 | 41 | 33
 
 
-# Dijagram pregleda promjena 
+## Dijagram pregleda promjena 
 
-![Dijagram promjena](https://github.com/stanari123/progiProjekt/blob/e6af7c12e6c952831189bfbca6d4c702bf921fbc/images/Commits%20over%20time.png)
+![Dijagram pregleda promjena](https://github.com/stanari123/progiProjekt/blob/main/images/commits.png)
+
+
+
+### Vinko Šapina
+![Vinko Šapina](https://github.com/stanari123/progiProjekt/blob/main/images/vinko.png)
+
+### Jakov Svalina
+![Jakov Svalina](https://github.com/stanari123/progiProjekt/blob/main/images/jakov.png)
+
+### Isa Trobradović
+![Isa Trobradović](https://github.com/stanari123/progiProjekt/blob/main/images/isa.png)
+
+### Luka Zorić
+![Luka Zorić](https://github.com/stanari123/progiProjekt/blob/main/images/luka.png)
+
+### Marko Vrkić
+![Marko Vrkić](https://github.com/stanari123/progiProjekt/blob/main/images/marko.png)
+
+### Oleksandr Malik
+![Oleksandr Malik](https://github.com/stanari123/progiProjekt/blob/main/images/oleks.png)
 
 # Kjučni izazovi i rješenja
 
